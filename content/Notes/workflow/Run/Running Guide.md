@@ -30,10 +30,14 @@ Anyways, how does this connect with your training? Understanding how to create a
 - *Overworking/Overtraining* - **pain** and **stress** during routine runs. Recovery time between hard runs is incomplete and you struggle to keep consistent pace across your runs. You may feel like you're getting weaker. It may also affect how well you sleep and a loss of appetite.
 Understanding the difference is key to not putting yourself in danger of injury or falling off a plan. 
 ## Physiology
-NOTE: I am by no means a Physiologist. This is a *very* basic overview of what parts of the body interact with marathon training
 ### Marathon Muscles
 As we move and expel energy, we use what are called skeletal muscles. These muscles consist of cable like structures of Muscle Fibers that are controlled by motor neurons. Each bundle of muscle fibers contains one of two types: slow-twitch and fast-twitch (of which there are three sub categories). Each bundle contains one muscle fiber, thousands of bundles create a muscle and each bundle is connected to a motor neuron controlled by the central nervous system. 
-In endurance sports like running we are primarily concerned with Type 1 Fibers or [[Slow Twitch Fibers]]
+In endurance sports like running we are primarily concerned with Type I Fibers or [[Slow Twitch Fibers]] and Type IIa Fibers. 
+A higher Type I Fiber contributes to faster long endurance times. You'll be relying heavily on these at the outset of your runs unless you are increasing pace, running against resistance like a hill or you run long enough to exhaust them.
+Unfortunately, Type I Fibers are genetically pre-disposed and there hasn't been much evidence to show how we can naturally bring up our fiber count. Thats where [[Fast Twitch Fibers]], particularly Type IIa fibers, come into play. Once your Type I Fibers exhaust, your body will move to use Fast Twitch. It will first rely on the larger, more aerobic Type IIa fibers before moving to the more burst heavy Type IIb fibers. The key is to train these Type IIa fibers through prolonged training stress to be more aerobic and fatigue-resistant as they'll be what you finish your race with. Your training should include some type of Fartlek (speed play) or hill workouts to push those fibers to adapt to exhaustive conditions.
+### $VO_2$Max
+[[VO2 Max]], as an indicator of oxygen transport, can be primarily looked at through its interaction with the heart, blood vessels and how effectively your blood transports blood to skeletal muscles. The better the $VO_2$Max, the more blood is being pumped with greater force and with less effort. Your score (if you have a watch tracking it) is an indicator described as ml/kg/min.
+It is also important to not that $VO_2$Max , while important, is not an overall indicator of marathon performance. Its not uncommon for 5k runners to have a higher $VO_2$Max than a marathon runner. So don't let it be the sole indicator of your training performance.
 
 ---
 ## Brands

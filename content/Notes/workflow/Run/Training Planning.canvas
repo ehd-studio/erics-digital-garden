@@ -1,18 +1,28 @@
 {
 	"nodes":[
-		{"id":"85344f2d7fc79da4","type":"text","text":"Intensity","x":-880,"y":-660,"width":250,"height":60,"color":"3"},
-		{"id":"cdf631a7c8b4ef2e","type":"text","text":"Balance","x":-880,"y":-560,"width":250,"height":60,"color":"3"},
-		{"id":"b7d92a4d162e3e3d","type":"text","text":"Consistency","x":-880,"y":-460,"width":250,"height":60,"color":"3"},
-		{"id":"b132fdfb1fb9ce7b","type":"text","text":"Recovery","x":-880,"y":-360,"width":250,"height":60,"color":"3"},
-		{"id":"08a04a0b65e1cf49","type":"text","text":"Mileage","x":-880,"y":-770,"width":250,"height":60,"color":"3"},
-		{"id":"ad31fb216c6f2eab","x":-560,"y":-730,"width":400,"height":400,"type":"file","file":"content/Reference/Running/Cumulative Fatigue.md"},
-		{"id":"465013b0eb1e08ee","type":"text","text":"Components of a Running Plan","x":-1320,"y":-590,"width":250,"height":60,"color":"4"}
+		{"id":"85344f2d7fc79da4","type":"text","text":"Intensity - pacing","x":-880,"y":-660,"width":250,"height":60,"color":"3"},
+		{"id":"cdf631a7c8b4ef2e","type":"text","text":"Balance - stress/strengthening","x":-880,"y":-560,"width":250,"height":60,"color":"3"},
+		{"id":"b7d92a4d162e3e3d","type":"text","text":"Consistency - gains","x":-880,"y":-460,"width":250,"height":60,"color":"3"},
+		{"id":"b132fdfb1fb9ce7b","type":"text","text":"Recovery - adaptation","x":-880,"y":-360,"width":250,"height":60,"color":"3"},
+		{"id":"08a04a0b65e1cf49","type":"text","text":"Mileage - distance improvement","x":-880,"y":-770,"width":250,"height":60,"color":"3"},
+		{"id":"ad31fb216c6f2eab","type":"file","file":"content/Reference/Running/Cumulative Fatigue.md","x":-560,"y":-730,"width":400,"height":400},
+		{"id":"465013b0eb1e08ee","type":"text","text":"Components of a Running Plan","x":-1320,"y":-590,"width":250,"height":60,"color":"4"},
+		{"id":"490430f0c4061edb","type":"text","text":"**Muscle Fibers**\nSpeed and effective muscular propulsion over an extended time","x":-1540,"y":40,"width":250,"height":110,"color":"3"},
+		{"id":"cbbaaad809a08f80","type":"text","text":"Physical Factors","x":-1260,"y":-80,"width":250,"height":60,"color":"4"},
+		{"id":"7c025cfdf57b4b08","type":"file","file":"content/Reference/Running/Slow Twitch Fibers.md","x":-1615,"y":220,"width":400,"height":400},
+		{"id":"e2e25f878146ded5","type":"file","file":"content/Reference/Running/Fast Twitch Fibers.md","x":-1615,"y":680,"width":400,"height":400},
+		{"id":"2ef71312bbcef6d0","type":"file","file":"content/Reference/Running/VO2 Max.md","x":-1035,"y":220,"width":400,"height":400},
+		{"id":"3a4a84a40ce4ae47","type":"text","text":"**$VO_2$Max**\nHow effectively blood/oxygen is being pumped around body/muscles","x":-960,"y":0,"width":250,"height":150,"color":"3"}
 	],
 	"edges":[
 		{"id":"1c15928ffe678724","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"08a04a0b65e1cf49","toSide":"left"},
 		{"id":"62dc65adc5c991eb","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"85344f2d7fc79da4","toSide":"left"},
 		{"id":"34e1bcf8cbe4b05d","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"cdf631a7c8b4ef2e","toSide":"left"},
 		{"id":"8e44e2d07d849ee0","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"b7d92a4d162e3e3d","toSide":"left"},
-		{"id":"72fa32a0ea25244c","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"b132fdfb1fb9ce7b","toSide":"left"}
+		{"id":"72fa32a0ea25244c","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"b132fdfb1fb9ce7b","toSide":"left"},
+		{"id":"ecf4a075ca7215ff","fromNode":"cbbaaad809a08f80","fromSide":"right","toNode":"490430f0c4061edb","toSide":"left"},
+		{"id":"306b57414a247743","fromNode":"cbbaaad809a08f80","fromSide":"right","toNode":"3a4a84a40ce4ae47","toSide":"left"},
+		{"id":"35c28d4e3698447d","fromNode":"3a4a84a40ce4ae47","fromSide":"bottom","toNode":"2ef71312bbcef6d0","toSide":"top"},
+		{"id":"49b045cb0e659a46","fromNode":"490430f0c4061edb","fromSide":"bottom","toNode":"7c025cfdf57b4b08","toSide":"top"}
 	]
 }
