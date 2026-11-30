@@ -17,7 +17,9 @@ Recreational jogging experienced a 'second boom' in popularity in the 1970s bols
 - Increased broadcasts of marathons like Boston, New York, Bay to Breakers and Chicago.
 - Jim Fixx's 'The Complete Book of Running'
 - 'Rocky' training montage running the streets of Philadelphia
+
 The popularity led to a massive increase not only in marathon competitors, but everyday joggers. Surges led to popularization of new running shoes like Blue Ribbon's Waffle Racer (soon to be Nike) and training plans from legend like Bill Bowerman and Arthur Lydiard. This foundation laid the groundwork for our modern landscape of how we view training and athletic performance in running. If you're interested in the background I'd recommend a couple of books:
+
 - *Shoe Dog* by Phil Knight - rise of Nike during the outset of the 1970s running craze
 - *Boston Marathon: The History of the World's Premier Running Event* by Tom Derderian - history of the race and background on how training changed over the years
 - *The Perfect Mile* by Neal Bascomb - breaking the 4 minute mile time
