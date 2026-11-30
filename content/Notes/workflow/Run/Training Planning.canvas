@@ -9,16 +9,16 @@
 		{"id":"ad31fb216c6f2eab","type":"file","file":"content/Reference/Running/Cumulative Fatigue.md","x":-945,"y":-1520,"width":400,"height":400},
 		{"id":"092376e074262d93","type":"text","text":"**Muscle Fibers**\nSpeed and effective muscular propulsion over an extended time","x":-1005,"y":41,"width":250,"height":108,"color":"3"},
 		{"id":"f8ac5f6c92ba333a","type":"text","text":"**VO2Max**\nHow effectively blood/oxygen is being pumped around body/muscles","x":-410,"y":21,"width":250,"height":148,"color":"3"},
-		{"id":"b7d92a4d162e3e3d","type":"text","text":"Consistency - gains","x":-880,"y":-947,"width":250,"height":60,"color":"3"},
 		{"id":"b132fdfb1fb9ce7b","type":"text","text":"Recovery - adaptation","x":-880,"y":-847,"width":250,"height":60,"color":"3"},
-		{"id":"85344f2d7fc79da4","type":"text","text":"Intensity - pacing","x":-880,"y":-740,"width":250,"height":60,"color":"3"},
 		{"id":"cdf631a7c8b4ef2e","type":"text","text":"Balance - stress/strengthening","x":-880,"y":-640,"width":250,"height":60,"color":"3"},
-		{"id":"feac0854043118ca","type":"text","text":"**SOS Run**\n'Something of Substance' runs. Training to improve [[Running Economy]]","x":-410,"y":-794,"width":250,"height":154,"color":"3"},
-		{"id":"355006402a2df18d","type":"text","text":"**Easy Run**\nZone 2 - You could speak in full sentences without stress and you are roughly using 70% of max heart rate","x":-410,"y":-1050,"width":250,"height":145,"color":"3"},
 		{"id":"114544701c2744b9","type":"text","text":"**Long Run**\nSimulating marathon fatigue without injury","x":0,"y":-924,"width":250,"height":107,"color":"3"},
 		{"id":"7a2e878026c648d2","type":"text","text":"**Tempo Run**\nMarathon Pace Run. \nInternalizing marathon goal pace, maintain pace, improve endurance, experiment with nutrition/hydration, improve [[Running Economy]] at goal pace.","x":0,"y":-794,"width":250,"height":154,"color":"3"},
 		{"id":"0f6f9366dc57106a","type":"text","text":"**Strength Training**\nMaintaining [[VO2Max]] under stress. Emphasize intensity with goal of stressing aerobic system.","x":0,"y":-617,"width":250,"height":154,"color":"3"},
-		{"id":"1b12581e006461cc","type":"text","text":"**Fartlek**\n'Speed Play'. Interval workouts to improve muscle and [[Running Economy]] development","x":0,"y":-434,"width":250,"height":154,"color":"3"}
+		{"id":"1b12581e006461cc","type":"text","text":"**Fartlek**\n'Speed Play'. Interval workouts to improve muscle and [[Running Economy]] development","x":0,"y":-434,"width":250,"height":154,"color":"3"},
+		{"id":"85344f2d7fc79da4","type":"text","text":"Intensity - pacing","x":-880,"y":-954,"width":250,"height":60,"color":"3"},
+		{"id":"b7d92a4d162e3e3d","type":"text","text":"Consistency - gains","x":-880,"y":-747,"width":250,"height":60,"color":"3"},
+		{"id":"feac0854043118ca","type":"text","text":"**SOS Run**\n'Something of Substance' runs. Training to improve [[Running Economy]]","x":-440,"y":-794,"width":250,"height":154,"color":"3"},
+		{"id":"355006402a2df18d","type":"text","text":"**Easy Run**\nZone 2 - You could speak in full sentences without stress and you are roughly using 70% of max heart rate","x":-440,"y":-996,"width":250,"height":145,"color":"3"}
 	],
 	"edges":[
 		{"id":"1c15928ffe678724","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"08a04a0b65e1cf49","toSide":"left"},
