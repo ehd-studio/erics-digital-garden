@@ -3,7 +3,6 @@ tags:
   - medium
   - seed
 ---
-
 The Community Imperative by David Lieberman
 [Attend Media Marketplace](https://attendtheatricalmarketplace.com/)
 [Leanwood Studios](https://investor.amctheatres.com/news-events/press-releases/detail/437/amc-entertainment-creates-leawood-films-with-the-aim-of-having-more-movies-distributed-on-to-the-big-screen)

@@ -1,5 +1,4 @@
 ### Unfinished Notes
-[[content/Reference/_Parsons/FW1/Managing Innovation/Index/Tools/SCAMPER|SCAMPER]]
 [[Informational Interviews]]
 [[Design Thinking Playbook]]
 [[Made to Stick]]

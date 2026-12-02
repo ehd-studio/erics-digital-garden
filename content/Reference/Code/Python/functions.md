@@ -1,3 +1,9 @@
+---
+tags:
+  - python
+  - code-block
+---
+
 A self contained block of code that can be continuously run.
 
 ---

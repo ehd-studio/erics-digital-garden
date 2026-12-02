@@ -33,9 +33,6 @@ This is a catch up from the previous weeks discussion as I have just now entered
 	- Jemez drafted at meeting on Globalization and Trade
 	- Just Transition **3. Global Solidarity** and **5. Fair Cost Distribution**
 ### Contrasts
-- 
-
-
 - **Deepening Democracy:** Both frameworks champion **"deep democracy,"** which is defined in Just Transition literature as a state where "workers and communities have control over the decisions that affect their daily lives". While Jemez works to build this internally through inclusive planning tables, Just Transition secures it structurally by establishing clean resources as a fundamental human right and asserting the right of communities to challenge oppressive entities.
 
 ---
@@ -59,7 +56,3 @@ While sister frameworks, they serve distinct operational roles:
 ### A Practical Synergy: Just Transition Northwest Indiana
 
 In practice, grassroots groups often treat these frameworks as two sides of the same coin. For example, during their 2023 door-to-door campaign against the MachH2 hydrogen hub, **Just Transition Northwest Indiana (JTNWI)** used **Just Transition** as the campaign's macro-goal (transitioning fenceline "sacrifice zones" to a healthier economy). At the exact same time, they used the **Jemez Principles** in their canvasser training manuals as the microscopic organizing methodology, instructing canvassers on how to listen humbly, build trust, and let residents speak from their own lived experience at the doors.
-
----
-
-🌱 Since Just Transition relies heavily on bridging the labor movement with frontline communities, we could look closer at how organizations navigate the historical tensions between "protecting jobs" and "protecting health." Would you like to explore how that dynamic plays out in these sources?

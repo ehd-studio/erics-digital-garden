@@ -1,3 +1,8 @@
+---
+tags:
+  - python
+---
+
 [Automate the Boring Stuff 3rd Edition](https://automatetheboringstuff.com/3e/)
 ## Chapter 1
 **Interactive Shell** - command line environment that reads direct input from users, executes commands and returns something immediately 

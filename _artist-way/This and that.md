@@ -6,6 +6,8 @@
 ---
 - I like the idea of being curious and creating technical spaces to explore and build on them (example is this repository) - I want to archive ideas and allow people to explore paths: having a grasp of both confidence in technical skills to build at will and the community to continue building within.
 - Words that stick out
+	- *Lineage*
+	- *Library development*
 	- Music
 	- Cultural Preservation
 	- local-to-global

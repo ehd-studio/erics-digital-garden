@@ -1,5 +1,7 @@
 [Creativity in Context by Teresa Amabile](https://search.library.newschool.edu/nde/fulldisplay?vid=01NYU_TNS:TNSNDE&tab=TNS_Local_Catalog_NDE&search_scope=NDE_MyInst_and_CI&offset=0&query=Creativity%20in%20Context&lang=en&docid=alma990023337270107875&adaptor=Local%20Search%20Engine&context=L&isFrbr=false&isHighlightedRecord=false&state=)
 
+*Hit Makers: The Science of Popularity in an Age of Distraction*. Derek Thompson. 2017
+
 _Art as Experience._ John Dewey. 1934. Perigree Books.
 
 _Creating Minds: An Anatomy of Creativity Seen Through the Lives of Freud, Picasso, Stravinsky, Eliot, Graham and Gandhi._ Howard Gardner. 1993. Basic Books.
