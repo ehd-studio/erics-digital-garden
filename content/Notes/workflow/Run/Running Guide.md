@@ -32,6 +32,12 @@ Anyways, how does this connect with your training? Understanding how to create a
 - *Overworking/Overtraining* - **pain** and **stress** during routine runs. Recovery time between hard runs is incomplete and you struggle to keep consistent pace across your runs. You may feel like you're getting weaker. It may also affect how well you sleep and a loss of appetite.
 Understanding the difference is key to not putting yourself in danger of injury or falling off a plan. 
 ## Physiology
+TLDR:
+Improved running is the result of consistent, optimal training. You should be: 
+- adapting muscle fibers through effective running stress
+- optimizing oxygen transport through consistent speed training
+- burning fat at a higher intensity
+In the end, training paced out effectively should equate to less oxygen being necessary to run at faster paces.
 ### Marathon Muscles
 As we move and expel energy, we use what are called skeletal muscles. These muscles consist of cable like structures of Muscle Fibers that are controlled by motor neurons. Each bundle of muscle fibers contains one of two types: slow-twitch and fast-twitch (of which there are three sub categories). Each bundle contains one muscle fiber, thousands of bundles create a muscle and each bundle is connected to a motor neuron controlled by the central nervous system. 
 In endurance sports like running we are primarily concerned with Type I Fibers or [[Slow Twitch Fibers]] and Type IIa Fibers. 
@@ -40,9 +46,13 @@ Unfortunately, Type I Fibers are genetically pre-disposed and there hasn't been 
 ### VO2 Max
 [[VO2 Max]], as an indicator of oxygen transport, can be primarily looked at through its interaction with the heart, blood vessels and how effectively your blood transports blood to skeletal muscles. The better the $VO_2$Max, the more blood is being pumped with greater force and with less effort. Your score (if you have a watch tracking it) is an indicator described as ml/kg/min.
 It is also important to not that $VO_2$Max , while important, is not an overall indicator of marathon performance. Its not uncommon for 5k runners to have a higher $VO_2$Max than a marathon runner. So don't let it be the sole indicator of your training performance.
+### Aerobic Threshold
+A big part of your marathon training is balancing how your body consumes energy. There are multiple levels of this energy consumption that rely on different sources and the first is your Aerobic system. 
+As you start to run at easy to moderate speeds, you'll be oxidizing fats and carbs. Your body has an endless amount of fats to consume and they contain more energy than carbs, but they take longer to oxidize. Carbs are easier to consume, but are in shorter supply and won't carry you for an entire marathon. Through your training, you'll be working on improving the size of your mitochondria in order to increase the volume of fats your body can burn. Your [[Aerobic Threshold]] is where your body is burning 50/50 fats and carbs. As your speed increases, this is a turning point where your body begins to move from burning high energy fats to quick burning carbohydrates.
 ### Anaerobic Threshold
 You'll rely heavily on your [[Aerobic Threshold]] to carry you for the majority of the race, but your [[Anaerobic Threshold]] is where you subsidize energy when it begins to run out. The anaerobic system is more burst heavy and relies more on glucose stores in the muscles to break down into lactate rather than oxygen. This is why you'll see marathon runners begin scarfing down gummies later in races as they try to replenish muscle stores for late race performance. The anaerobic threshold is where your body is unable to clear the lactate quick enough resulting in muscle fatigue. This threshold (also called the lactate threshold) is a huge indicator between elite endurance running and just average. The longer your body can rely on the aerobic system to carry you before moving to the anaerobic, the more efficient your run will be. This is also why [[Interval Training]] is so important as it raises your VO2 Max, improves aerobic performance and helps your body clear lactate faster through repeated hard efforts.
-### Aerobic Threshold
+### Running Economy
+Wrapping all of this up in a nice bow, [[Running Economy]] describes the amount of oxygen you utilize at a given pace. Your goal is to always use less oxygen to maintain a given pace. This is attained through high running volume in order to keep adaptations and speed training to build up adaptations. For your given race pace, you need to work your body up to optimally utilizing oxidation of fuel sources. If you opt to run at faster paces for all runs, you risk blowing past thresholds and losing all the physiological benefits you get from running each workout *at the pace you can comfortablly be in*. This is all to say that to have a good Running Economy, you need to set weekly training goals that emphasize volume and speed within the range of time your body is ready for and *NOT* jump immediately into your goal pace.
 
 ---
 ## Brands

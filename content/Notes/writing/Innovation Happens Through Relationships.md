@@ -7,9 +7,26 @@ tags:
 
 ---
 
+```
+EDITS
+- The first graf is far too generous and the folks that really do the tough work of running the shop (both in Opinion and at The Athletic) are not me. 
+- In the second graf, I want to be sensitive about sharing newsroom information. Let me know what you think and if you have any questions. You can reach me at [812-325-1947](tel:\(812\)%20325-1947) if it's easier to talk anything through. 
+
+Cruzata’s career has taken her from international policy to The New York Times Opinion section,  
+where she managed **supported** a global group of writers and editors, and now to The Athletic, where she  
+**supports** lead the organization **in publishing best-in-class sports journalism** next iteration. Across these experiences, she has developed a  
+guiding principle: understanding people, making room for their ideas, and moving those ideas  
+through an organization are central to innovation.
+
+At The Athletic, **the team has many tools at their disposal** teams use consumer research, focus groups, an Audience Insights group, and  
+A/B testing to understand how readers engage with coverage and **respond to** personalize feeds around  
+individual reader interests. Cruzata’s examples helped us see how empathy for user needs can  
+shape the questions a team asks before developing a product or service.
+```
+
 If you ask what is driving innovation in media today, the conversation often turns to AI, algorithms, new platforms, and whatever disruption comes next. Kristen Cruzata, Chief of Staff at The Athletic, offered our Managing Innovation in Media class a different starting point: innovation happens through the relationships we build.
 
-Cruzata’s career has taken her from international policy to The New York Times Opinion section, where she managed a global group of writers and editors, and now to The Athletic, where she helps lead the organization’s next iteration. Across these experiences, she has developed a guiding principle: understanding people, making room for their ideas, and moving those ideas through an organization are central to innovation.
+Cruzata’s career has taken her from international policy to The New York Times Opinion section, where she supported a global group of writers and editors, and now to The Athletic, where she supports the organization’s next iteration. Across these experiences, she has developed a guiding principle: understanding people, making room for their ideas, and moving those ideas through an organization are central to innovation.
 
 Our conversation challenged us to think about innovation as something that happens between people, shaped by trust, communication, preparation, and the willingness to learn.
 ### Are the Right People in the Room?

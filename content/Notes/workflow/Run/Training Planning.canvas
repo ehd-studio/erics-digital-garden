@@ -10,18 +10,20 @@
 		{"id":"b7d92a4d162e3e3d","type":"text","text":"Consistency - gains","x":-880,"y":-747,"width":250,"height":60,"color":"3"},
 		{"id":"e2e25f878146ded5","type":"file","file":"content/Reference/Running/Fast Twitch Fibers.md","x":-1070,"y":819,"width":400,"height":400},
 		{"id":"7c025cfdf57b4b08","type":"file","file":"content/Reference/Running/Slow Twitch Fibers.md","x":-1070,"y":359,"width":400,"height":400},
-		{"id":"2ef71312bbcef6d0","type":"file","file":"content/Reference/Running/VO2 Max.md","x":-485,"y":359,"width":400,"height":400},
 		{"id":"092376e074262d93","type":"text","text":"**Muscle Fibers**\nSpeed and effective muscular propulsion over an extended time","x":-1005,"y":140,"width":250,"height":108,"color":"3"},
-		{"id":"f8ac5f6c92ba333a","type":"text","text":"**VO2Max**\nHow effectively blood/oxygen is being pumped around body/muscles","x":-410,"y":120,"width":250,"height":148,"color":"3"},
 		{"id":"114544701c2744b9","type":"text","text":"**Long Run**\nSimulating marathon fatigue without injury","x":155,"y":-972,"width":250,"height":107,"color":"3"},
 		{"id":"7a2e878026c648d2","type":"text","text":"**Tempo Run**\nMarathon Pace Run. \nInternalizing marathon goal pace, maintain pace, improve endurance, experiment with nutrition/hydration, improve Running Economy at goal pace.","x":155,"y":-842,"width":250,"height":250,"color":"3"},
 		{"id":"0f6f9366dc57106a","type":"text","text":"**Strength Training**\nMaintaining VO2Max under stress. Emphasize intensity with goal of stressing aerobic system.","x":155,"y":-568,"width":250,"height":154,"color":"3"},
 		{"id":"1b12581e006461cc","type":"text","text":"**Fartlek**\n'Speed Play'. Interval workouts to improve muscle and Running Economy development","x":155,"y":-385,"width":250,"height":154,"color":"3"},
 		{"id":"355006402a2df18d","type":"text","text":"**Easy Run**\nZone 2 - You could speak in full sentences while running and you are roughly using 70% of max heart rate","x":-285,"y":-996,"width":250,"height":145,"color":"3"},
 		{"id":"feac0854043118ca","type":"text","text":"**SOS Run**\n'Something of Substance' runs. Training to improve Running Economy","x":-285,"y":-794,"width":250,"height":154,"color":"3"},
-		{"id":"5f0773a594cde1d2","type":"text","text":"- better lactate clearance and use\n- higher VO2 Max\n- Stronger Aerobic/mitochondrial support\n- Greater fatigue tolerance","x":660,"y":-393,"width":360,"height":170,"color":"3"},
-		{"id":"bea77e9073b76a4b","x":-1595,"y":419,"width":400,"height":400,"type":"file","file":"content/Reference/Running/Anaerobic Threshold.md"},
-		{"id":"869e501b302f50ea","type":"text","text":"**Anaerobic Threshold**\nHighest intensity you can maintain before lactate begins to build up and muscles begin to fatigue.","x":-1540,"y":140,"width":250,"height":180,"color":"3"}
+		{"id":"5f0773a594cde1d2","type":"text","text":"**Aerobic/Anaerobic Threshold**\nbetter lactate clearance and use, higher VO2 Max, stronger Aerobic/mitochondrial support, greater fatigue tolerance","x":640,"y":-350,"width":360,"height":119,"color":"3"},
+		{"id":"46e3bf0da19392b2","type":"text","text":"**Aerobic Threshold**\nBurning fat at a higher volume and for longer periods of fast running through increased mitochondria size.","x":-2000,"y":140,"width":250,"height":180,"color":"3"},
+		{"id":"99937c22f8d70e83","x":-2075,"y":419,"width":400,"height":400,"type":"file","file":"content/Reference/Running/Aerobic Threshold.md"},
+		{"id":"bea77e9073b76a4b","type":"file","file":"content/Reference/Running/Anaerobic Threshold.md","x":-1560,"y":419,"width":400,"height":400},
+		{"id":"869e501b302f50ea","type":"text","text":"**Anaerobic Threshold**\nHighest intensity you can maintain before lactate begins to build up and muscles begin to fatigue.","x":-1505,"y":140,"width":250,"height":180,"color":"3"},
+		{"id":"2ef71312bbcef6d0","type":"file","file":"content/Reference/Running/VO2 Max.md","x":-560,"y":359,"width":400,"height":400},
+		{"id":"f8ac5f6c92ba333a","type":"text","text":"**VO2Max**\nHow effectively blood/oxygen is being pumped around body/muscles","x":-485,"y":120,"width":250,"height":148,"color":"3"}
 	],
 	"edges":[
 		{"id":"1c15928ffe678724","fromNode":"465013b0eb1e08ee","fromSide":"right","toNode":"08a04a0b65e1cf49","toSide":"left"},
@@ -43,6 +45,7 @@
 		{"id":"7b9f18eb2253a517","fromNode":"08a04a0b65e1cf49","fromSide":"right","toNode":"feac0854043118ca","toSide":"left"},
 		{"id":"11df6fd72cb3443d","fromNode":"08a04a0b65e1cf49","fromSide":"right","toNode":"355006402a2df18d","toSide":"left"},
 		{"id":"e59d21522462f997","fromNode":"cbbaaad809a08f80","fromSide":"bottom","toNode":"869e501b302f50ea","toSide":"top"},
-		{"id":"9e8f2dc2b4d4182d","fromNode":"1b12581e006461cc","fromSide":"right","toNode":"5f0773a594cde1d2","toSide":"left"}
+		{"id":"9e8f2dc2b4d4182d","fromNode":"1b12581e006461cc","fromSide":"right","toNode":"5f0773a594cde1d2","toSide":"left"},
+		{"id":"9d5ea1f3abfd3003","fromNode":"bea77e9073b76a4b","fromSide":"bottom","toNode":"46e3bf0da19392b2","toSide":"top"}
 	]
 }
