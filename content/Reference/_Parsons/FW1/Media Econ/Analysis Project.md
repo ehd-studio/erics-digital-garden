@@ -93,3 +93,7 @@ Understanding geographic scopes, leadership teams, and market focuses of each.
 - **Is Spotify expansion into new markets viable? Are rural markets accessing streaming for the first time widespread and are the demographics shifting in favor or against Spotify?**
 	- **Local for Global Music Streaming (MENA, APAC)** - Spotify strategy in markets where rural markets are so different
 	- **dispora as an indicator of viability?** Warner discussed how their distribution shifts to larger markets and serving them better. Does this show a demand or infrastructure that spotify could enter?
+
+- Model out Warner Music and Spotify revenue
+	- Synchronization and A24 Music
+- Cut time for your presentation (~10 minutes)

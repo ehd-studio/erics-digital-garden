@@ -37,6 +37,7 @@ Improved running is the result of consistent, optimal training. You should be:
 - adapting muscle fibers through effective running stress
 - optimizing oxygen transport through consistent speed training
 - burning fat at a higher intensity
+
 In the end, training paced out effectively should equate to less oxygen being necessary to run at faster paces.
 ### Marathon Muscles
 As we move and expel energy, we use what are called skeletal muscles. These muscles consist of cable like structures of Muscle Fibers that are controlled by motor neurons. Each bundle of muscle fibers contains one of two types: slow-twitch and fast-twitch (of which there are three sub categories). Each bundle contains one muscle fiber, thousands of bundles create a muscle and each bundle is connected to a motor neuron controlled by the central nervous system. 
