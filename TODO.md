@@ -1,5 +1,7 @@
 ### Unfinished Notes
 [[Informational Interviews]]
+[[4 Lenses to Look at Media]]
+[[_Ethics Code]]
 [[Design Thinking Playbook]]
 [[Made to Stick]]
 [[Bring Your Breakthrough Ideas to Life]]

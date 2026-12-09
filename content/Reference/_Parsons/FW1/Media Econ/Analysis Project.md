@@ -89,11 +89,20 @@ Understanding geographic scopes, leadership teams, and market focuses of each.
 - Identify how macro forces (big tech) influences your area of interest 
 	- What is the actual technology that could disrupt (go through media macro forces in slideshow - Government Intervention, Consumer Shift, Tech Change, Corporation Consolidation)
 
-## Analysis Project
+### Post Interview Proposal
 - **Is Spotify expansion into new markets viable? Are rural markets accessing streaming for the first time widespread and are the demographics shifting in favor or against Spotify?**
 	- **Local for Global Music Streaming (MENA, APAC)** - Spotify strategy in markets where rural markets are so different
 	- **dispora as an indicator of viability?** Warner discussed how their distribution shifts to larger markets and serving them better. Does this show a demand or infrastructure that spotify could enter?
 
-- Model out Warner Music and Spotify revenue
-	- Synchronization and A24 Music
+## Analysis Project
+- **Model out Warner Music and A24 revenue for music sync**
+	- Synchronization between music labels and studios, production studios upstarting their own music labels (Is A24 special? Or is this replicable for other independent studios and artists?)
+	- [How A24 Is Building an Indie Music Empire, One Soundtrack At a Time](https://www.billboard.com/culture/tv-film/a24-music-movie-soundtracks-indie-label-1235702477/)
+	- [WARNER CHAPPELL UNIFIES MUSIC PUBLISHING AND PRODUCTION MUSIC SYNC TEAMS UNDER RICH ROBINSON](https://www.wmg.com/news/warner-chappell-unifies-music-publishing-and-production-music-sync-teams-under-rich-robinson)
 - Cut time for your presentation (~10 minutes)
+- Use 4 lenses of the industry or Porters 5 forces if applicable
+- Can you integrate ideas from these books Paul recommended? (perhaps on the front end with landscape)
+	- Enshitification
+	- Techno Feudalism
+	- The Age of Extraction
+	- The Attention Economy

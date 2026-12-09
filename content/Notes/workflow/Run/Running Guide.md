@@ -31,6 +31,7 @@ Anyways, how does this connect with your training? Understanding how to create a
 - [[Cumulative Fatigue]] - expected **tiredness** and **soreness** across a training block, but generally still more energy left. Performance is not hindered and strength allows for increased training loads.
 - *Overworking/Overtraining* - **pain** and **stress** during routine runs. Recovery time between hard runs is incomplete and you struggle to keep consistent pace across your runs. You may feel like you're getting weaker. It may also affect how well you sleep and a loss of appetite.
 Understanding the difference is key to not putting yourself in danger of injury or falling off a plan. 
+---
 ## Physiology
 TLDR:
 Improved running is the result of consistent, optimal training. You should be: 

@@ -5,9 +5,9 @@ A *marketing funnel* (or conversion funnel) is a strategic framework designed to
 
 While naming conventions vary across industries, a standard marketing funnel follows a top-down structure—often modeled after the classic AIDA (Awareness, Interest, Desire, Action) framework or divided into three core tiers:
 
-1. **Top of Funnel (TOFU) / Awareness Stage:** The broadest part of the funnel focused on capturing attention and introducing potential buyers to a brand or problem through educational content, SEO, social media, and digital ads.
-2. **Middle of Funnel (MOFU) / Consideration Stage:** Targets prospects evaluating solutions against alternatives by providing deeper, comparative materials such as whitepapers, e-books, webinars, and product demonstrations.
-3. **Bottom of Funnel (BOFU) / Decision & Action Stage:** Focuses on converting high-intent prospects into customers through validation tools like free trials, pricing pages, ROI calculators, and client testimonials.
+1. **Top of Funnel (TOFU) - AWARENESS:** Stage to attract audiences. The broadest part of the funnel focused on capturing attention and introducing potential buyers to a brand or problem through educational content, SEO, social media, and digital ads.
+2. **Middle of Funnel (MOFU) - CONSIDERATION:** Stage to inform audiences. Targets prospects evaluating solutions against alternatives by providing deeper, comparative materials such as whitepapers, e-books, webinars, and product demonstrations.
+3. **Bottom of Funnel (BOFU) - CONVERSION/LOYALTY/ADVOCACY:** Where audiences are converted and feel engage with the company. Focuses on converting high-intent prospects into customers through validation tools like free trials, pricing pages, ROI calculators, and client testimonials.
 
 ---
 

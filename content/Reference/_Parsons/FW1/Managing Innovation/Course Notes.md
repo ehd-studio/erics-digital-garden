@@ -11,4 +11,8 @@
 	- Prompt engineering is understanding models, your taste/references defines the usefulness of it.
 - 'Power of acknowledging the obvious' -> asking questions to obvious things in order to force you to change perspective
 - **build a group to support your development (mentors, lawyers, better creatives, economists)**
-- 
+
+- Core knowledge of something will help you build a base of trustworthiness
+	- with your background what is it?
+- That core knowledge can help you use AI more ethically
+
