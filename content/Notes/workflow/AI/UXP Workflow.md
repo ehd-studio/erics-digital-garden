@@ -1,3 +1,9 @@
+---
+tags:
+  - ai
+  - adobe-cc
+---
+
 With the modern capabilities of the Unified Extensibility Platform (UXP), developers can deeply integrate Adobe applications with Large Language Models (LLMs) like ChatGPT, Claude, and Gemini to create highly advanced, AI-assisted workflows. A prime example of this is the UXP-based extension **MATE**, which transforms how designers approach automation, coding, and content creation.
 
 Here are some of the modern AI workflows made possible through UXP frameworks:

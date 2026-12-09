@@ -1,3 +1,10 @@
+---
+tags:
+  - ethics
+  - ai
+---
+
+
 [MIT 6.S191: AI Bias and Fairness](https://www.youtube.com/watch?v=wmyVODy_WD8&t=9s)
 
 - humans label and categorize sensory inputs to simplify groups

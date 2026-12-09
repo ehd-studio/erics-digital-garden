@@ -1,3 +1,11 @@
+---
+tags:
+  - bud
+  - ethics
+  - ai
+---
+
+
 - Show that you have thought about usage and affect others (not just slop)
 - Codification of how you will use AI ethically throughout work
 - Understanding the net of people that AI usage affects and how to discuss its usage with those groups

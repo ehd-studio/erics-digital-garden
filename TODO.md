@@ -1,6 +1,9 @@
 ### Unfinished Notes
 [[Informational Interviews]]
 [[4 Lenses to Look at Media]]
+[[Branding for a Creator Studio]]
+[[Connecting Creators with Global Artisans]]
+[[Wedding Design Ecosystem]]
 [[_Ethics Code]]
 [[Design Thinking Playbook]]
 [[Made to Stick]]
