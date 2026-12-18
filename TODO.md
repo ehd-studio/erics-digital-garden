@@ -1,6 +1,7 @@
 ### Unfinished Notes
 [[Informational Interviews]]
 [[4 Lenses to Look at Media]]
+[[Community Flywheel]]
 [[Branding for a Creator Studio]]
 [[Connecting Creators with Global Artisans]]
 [[Wedding Design Ecosystem]]

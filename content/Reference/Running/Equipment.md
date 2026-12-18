@@ -77,6 +77,7 @@ tags:
 - Pace
 - Parel Studios
 - Participation
+- SOAR
 
 ## Supplies
 - [Loop Running](https://thelooprunning.com/?srsltid=AY6E960UO_DiCaLvLKP4qqp-3LRafa0-MOmRnyxwfRGgW3179qoiviuP)
